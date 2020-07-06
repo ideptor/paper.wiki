@@ -36,4 +36,21 @@ $ export PATH=$PATH:"path2defects4j"/framework/bin
 Check installation:
 ```
 defects4j info -p Lang
+Summary of configuration for Project: Lang
+--------------------------------------------------------------------------------
+    Script dir: /gitworkspace/defects4j/framework
+      Base dir: /gitworkspace/defects4j
+    Major root: /gitworkspace/defects4j/major
+      Repo dir: /gitworkspace/defects4j/project_repos
+--------------------------------------------------------------------------------
+    Project ID: Lang
+       Program: commons-lang
+    Build file: /gitworkspace/defects4j/framework/projects/Lang/Lang.build.xml
+--------------------------------------------------------------------------------
+           Vcs: Vcs::Git
+    Repository: /gitworkspace/defects4j/project_repos/commons-lang.git
+     Commit db: /gitworkspace/defects4j/framework/projects/Lang/active-bugs.csv
+Number of bugs: 64
+--------------------------------------------------------------------------------
+
 ```
