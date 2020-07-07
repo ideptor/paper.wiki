@@ -20,7 +20,7 @@ Writing default config to: /root/.jupyter/jupyter_notebook_config.py
 # vi /root/.jupyter/jupyter_notebook_config.py
 ```
 아래의 내용 수정
-`c.LabApp.workspaces_dir = '/gitworkspace/jupyter/lab/'`
+`c.NotebookApp.notebook_dir = '/gitworkspace/jupyter/lab/'`
 
 실행
 ```
