@@ -1,0 +1,29 @@
+https://jybaek.tistory.com/791
+
+```
+$ docker pull pytorch/pytorch
+$ docker run -dit --name pytorch --mount src="d:\gitworkspace",dst=/gitworkspace,type=bind -p 8888:8888 --gpus all --restart=always pytorch/pytorch
+```
+
+docker 안에서 jupyter 설치
+
+```
+$ docker exec -it pytorch/pytorch bash
+# conda install jupyter
+# conda install jupyterlab
+```
+
+jupyterlab 환경설정
+```
+# jupyter lab --generate-config
+Writing default config to: /root/.jupyter/jupyter_notebook_config.py
+# vi /root/.jupyter/jupyter_notebook_config.py
+```
+아래의 내용 수정
+`c.LabApp.workspaces_dir = '/gitworkspace/jupyter/lab/'`
+
+실행
+```
+# jupyter lab --ip=0.0.0.0 --port=8888 --allow-root
+```
+
