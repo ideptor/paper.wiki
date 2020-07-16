@@ -33,6 +33,7 @@ Running ant (compile.tests)................................................ OK
 
 Create confix.properties and tests.* for configuration.
 ```
+# cp ../confix.properties.sample .
 # ../config.sh . 
 ```
 
