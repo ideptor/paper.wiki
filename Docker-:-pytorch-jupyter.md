@@ -28,6 +28,9 @@ Writing default config to: /root/.jupyter/jupyter_notebook_config.py
 # jupyter lab --ip=0.0.0.0 --port=8888 --allow-root
 ```
 
+# Getting started with CUDA on Ubuntu on WSL 2
+
+> https://ubuntu.com/blog/getting-started-with-cuda-on-ubuntu-on-wsl-2
 
 # 참고
 - https://89douner.tistory.com/m/96?category=878197
