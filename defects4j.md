@@ -55,3 +55,20 @@ Number of bugs: 64
 --------------------------------------------------------------------------------
 
 ```
+
+# docker image commit
+
+```
+$ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+f984c9afaddf        ubuntu:18.04        "/bin/bash"         23 minutes ago      Up 23 minutes                           ubuntu
+
+$ docker commit ubuntu ubuntu-1804-dev
+sha256:579f583b4adcd476559f25cbba2070a0d7a....
+
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+ubuntu-1804-dev     latest              579f583b4adc        7 minutes ago       826MB
+ubuntu              18.04               d27b9ffc5667        2 weeks ago         64.2MB
+```
+
