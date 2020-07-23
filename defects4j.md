@@ -6,7 +6,7 @@ https://github.com/rjust/defects4j
 
 ```
 $ docker image pull ubuntu:18.04
-$ docker run --name ubuntu -dit --mount src="d:\gitworkspace",dst=/gitworkspace,type=bind ubuntu:18.04
+$ docker run --name ubuntu -dit --mount src="d:\_shared",dst=/gitworkspace,type=bind ubuntu:18.04
 $ docker exec -it ubuntu bash
 ```
 
